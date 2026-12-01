@@ -2387,7 +2387,7 @@ GIÁM ĐỐC
         Category = "UBND xã/phường",
         Description = "Xác nhận nơi cư trú của công dân",
         TemplateContent = @"ỦY BAN NHÂN DÂN
-[XÃ/PHƯỜNG/THỊ TRẤN]
+[XÃ/PHƯỜNG/ĐẶC KHU]
 -------
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 Độc lập - Tự do - Hạnh phúc

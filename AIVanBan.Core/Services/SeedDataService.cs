@@ -48,7 +48,7 @@ public class SeedDataService
         new(
             Title: "Quyết định bổ nhiệm Phó Giám đốc",
             Subject: "Bổ nhiệm ông Nguyễn Văn A giữ chức vụ Phó Giám đốc phụ trách kỹ thuật",
-            Content: "Căn cứ Luật Tổ chức Chính quyền địa phương năm 2015;\n" +
+            Content: "Căn cứ Luật Tổ chức chính quyền địa phương số 72/2025/QH15;\n" +
                      "Căn cứ Nghị định số 138/2020/NĐ-CP về tuyển dụng, sử dụng và quản lý công chức;\n" +
                      "Xét đề nghị của Hội đồng tuyển dụng và bổ nhiệm cán bộ,\n\n" +
                      "QUYẾT ĐỊNH:\n\n" +
@@ -463,7 +463,7 @@ public class SeedDataService
         new(
             Title: "Chỉ thị tăng cường phòng chống tham nhũng",
             Subject: "Tăng cường công tác phòng, chống tham nhũng, tiêu cực trong cơ quan nhà nước",
-            Content: "Kính gửi: Thủ trưởng các Sở, ban, ngành; Chủ tịch UBND các huyện\n\n" +
+            Content: "Kính gửi: Thủ trưởng các Sở, ban, ngành; Chủ tịch UBND các xã, phường\n\n" +
                      "Chủ tịch UBND Tỉnh chỉ thị:\n\n" +
                      "1. Tăng cường công khai, minh bạch\n" +
                      "2. Thực hiện nghiêm kê khai tài sản, thu nhập\n" +
@@ -482,7 +482,7 @@ public class SeedDataService
         new(
             Title: "Thông tư hướng dẫn quản lý kinh phí CCHC",
             Subject: "Hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí CCHC",
-            Content: "Căn cứ Luật Ngân sách nhà nước năm 2015;\n" +
+            Content: "Căn cứ Luật Ngân sách nhà nước số 89/2025/QH15;\n" +
                      "Căn cứ Nghị định 163/2016/NĐ-CP;\n\n" +
                      "Bộ Tài chính hướng dẫn:\n\n" +
                      "Chương I. QUY ĐỊNH CHUNG\n" +
@@ -666,7 +666,7 @@ public class SeedDataService
         new(
             Title: "Hướng dẫn đánh giá, xếp loại CBCCVC năm 2025",
             Subject: "Hướng dẫn đánh giá, xếp loại chất lượng cán bộ, công chức, viên chức năm 2025",
-            Content: "Kính gửi: Thủ trưởng các Sở, ban, ngành; Chủ tịch UBND huyện, TP\n\n" +
+            Content: "Kính gửi: Thủ trưởng các Sở, ban, ngành; Chủ tịch UBND các xã, phường\n\n" +
                      "Căn cứ Nghị định 90/2020/NĐ-CP, Sở Nội vụ hướng dẫn:\n\n" +
                      "I. ĐỐI TƯỢNG: Toàn bộ CBCCVC trong biên chế và hợp đồng\n\n" +
                      "II. TIÊU CHÍ ĐÁNH GIÁ:\n" +
