@@ -1,0 +1,79 @@
+1
+00:00:01,100 --> 00:00:06,443
+Sắp nghỉ Tết Dương lịch — thông báo lịch nghỉ · phân công trực
+
+2
+00:00:06,493 --> 00:00:11,474
+Ai trực ngày nào, mấy giờ — viết sao cho rõ?
+
+3
+00:00:11,524 --> 00:00:15,779
+Soạn thảo AI → Thông báo
+
+4
+00:00:15,829 --> 00:00:19,086
+Nội dung — lịch nghỉ Tết · ngày làm lại
+
+5
+00:00:19,136 --> 00:00:22,838
+Thời gian — 01/01 → hết 03/01/2027
+
+6
+00:00:22,888 --> 00:00:26,007
+Nhiệm vụ giao — ai trực · ngày nào · mấy giờ
+
+7
+00:00:26,057 --> 00:00:30,768
+Người ký · chức danh — lấy sẵn từ Cài đặt
+
+8
+00:00:30,818 --> 00:00:33,502
+Soạn bằng AI · chờ ~10 giây
+
+9
+00:00:33,552 --> 00:00:38,543
+Bản nháp — lịch trực từng ngày · từng người
+
+10
+00:00:38,593 --> 00:00:41,526
+Xem bố cục → trang thông báo
+
+11
+00:00:41,576 --> 00:00:46,171
+Tên cơ quan · quốc hiệu · tiêu đề thông báo
+
+12
+00:00:46,221 --> 00:00:51,561
+Căn cứ — AI để trống · anh chị ghi văn bản phù hợp
+
+13
+00:00:51,611 --> 00:00:56,712
+Cuối trang — Chủ tịch · Nguyễn Văn B đã điền
+
+14
+00:00:56,762 --> 00:01:00,095
+Xuất Word → tải về máy
+
+15
+00:01:00,145 --> 00:01:03,568
+Tệp Word — sửa được ngay
+
+16
+00:01:03,618 --> 00:01:08,565
+Dọn phòng · tắt điện — AI đề xuất, soát lại
+
+17
+00:01:08,615 --> 00:01:12,496
+Ghi số · ngày tháng → trình ký
+
+18
+00:01:12,546 --> 00:01:18,606
+Tóm lại: Chọn Thông báo · gõ 3 ô · AI xếp lịch trực từng ngày · Ghi căn cứ · trình ký
+
+19
+00:01:18,656 --> 00:01:21,168
+Dùng thử miễn phí — ngay trên trình duyệt
+
+20
+00:01:21,218 --> 00:01:28,326
+Gói Khởi đầu 99.000đ/tháng · app.vanbanplus.giakiemso.com

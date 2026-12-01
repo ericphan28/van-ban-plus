@@ -1,0 +1,131 @@
+{
+ "_ghi_chu": "s = giây trong MP4; hop = [x0,y0,x1,y1] % khung 390×844",
+ "moc": [
+  {
+   "nhan": "soan-thao",
+   "s": 1.8
+  },
+  {
+   "nhan": "cham-cong-van",
+   "s": 4.98,
+   "hop": [
+    4.1,
+    14,
+    48.7,
+    29.3
+   ]
+  },
+  {
+   "nhan": "form",
+   "s": 6.87
+  },
+  {
+   "nhan": "go-Kính gửi (nơi nhận chính)",
+   "s": 8.46,
+   "hop": [
+    8.5,
+    35.4,
+    91.5,
+    41.1
+   ]
+  },
+  {
+   "nhan": "go-Trích yếu (V/v)",
+   "s": 13.3,
+   "hop": [
+    8.5,
+    51,
+    91.5,
+    56.7
+   ]
+  },
+  {
+   "nhan": "go-Nội dung chính",
+   "s": 16.29,
+   "hop": [
+    8.5,
+    63.8,
+    91.5,
+    74.9
+   ]
+  },
+  {
+   "nhan": "o-ky",
+   "s": 24.55
+  },
+  {
+   "nhan": "cham-soan-ai",
+   "s": 32.36,
+   "hop": [
+    8.5,
+    78.6,
+    67,
+    83.8
+   ]
+  },
+  {
+   "nhan": "ai-dang-xu-ly",
+   "s": 32.41
+  },
+  {
+   "nhan": "ai-xong",
+   "s": 44.46
+  },
+  {
+   "nhan": "ket-qua-dau",
+   "s": 46.43
+  },
+  {
+   "nhan": "luot-xong",
+   "s": 55.99
+  },
+  {
+   "nhan": "cham-bo-cuc",
+   "s": 57.59,
+   "hop": [
+    4.1,
+    18.8,
+    35.6,
+    24.1
+   ]
+  },
+  {
+   "nhan": "bo-cuc",
+   "s": 59.48
+  },
+  {
+   "nhan": "bo-cuc-1",
+   "s": 64.5
+  },
+  {
+   "nhan": "bo-cuc-2",
+   "s": 66.01
+  },
+  {
+   "nhan": "bo-cuc-3",
+   "s": 67.52
+  },
+  {
+   "nhan": "bo-cuc-4",
+   "s": 69.02
+  },
+  {
+   "nhan": "cham-xuat-word",
+   "s": 72.31,
+   "hop": [
+    4.1,
+    25,
+    33.8,
+    30.2
+   ]
+  },
+  {
+   "nhan": "da-tai-word",
+   "s": 73.09
+  },
+  {
+   "nhan": "het",
+   "s": 76.2
+  }
+ ]
+}

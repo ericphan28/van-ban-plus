@@ -33,6 +33,8 @@ mỗi câu soát với mã / prod, ghi ✔ đầu tệp clip. NĐ 30 chỉ đư�
 | 11 | Cuối năm: giấy mời hội nghị tổng kết | web | Soạn thảo AI › Giấy mời |
 | 12 | Cuối năm: tờ trình xin bổ sung kinh phí tổng kết, khen thưởng | web | Soạn thảo AI › Tờ trình |
 | 13 | Cuối năm: quyết định khen thưởng tập thể, cá nhân | web | Soạn thảo AI › Quyết định › mẫu khen thưởng |
+| 14 | Cuối năm: công văn đôn đốc nộp báo cáo năm | web | Soạn thảo AI › Công văn |
+| 15 | Cuối năm: thông báo nghỉ Tết Dương lịch + phân công trực | web | Soạn thảo AI › Thông báo |
 
 **Khuôn từ clip 09 (chủ dự án chốt 01/12/2026, sau nhận xét 27/11 «quá nhanh, quá ngắn»):** 75–90 s, MỘT việc, 2–3 thao tác,
 mỗi kết quả dừng ≥ 2 s + phóng chỗ bấm, đoạn AI chờ tua nhanh có nhãn; chủ đề mở đầu = việc cuối năm. Khuôn tệp gần nhất: clip 11.
@@ -84,6 +86,14 @@ không có trong bản gốc → không phóng phần thân; «Xuất Word» c�
 - 13 «Quyết định khen thưởng cuối năm», 84,4 s — tài khoản 6, `quay-13.mjs`. Gõ 3 ô, người ký lấy từ Cài đặt → AI 11 s, 6 credit →
   Word 2 trang. AI tự thêm căn cứ (không đọc tên luật), Điều 2 tiền thưởng → «AI viết thêm, soát lại». Lỗi: Nơi nhận trộn «Phó CTHĐND,
   Phó CTUBND». Nghe lại «trang», «tệp».
+
+14–15 dựng PC 01/12/2026, quay SAU bản sửa API `cf3f1ef` (AI không tự điền căn cứ, Nơi nhận tách HĐND/UBND) + web `46be65f`
+(ô người ký Giấy mời, ô nhiều dòng):
+- 14 «Công văn đôn đốc nộp báo cáo năm», 89,8 s — tài khoản 5, `quay-14.mjs`. Gõ 3 ô (kính gửi · trích yếu · 4 ấp + 2 bộ phận chưa nộp,
+  hạn 17 giờ 15/12/2026) → AI 12 s, 7 credit → Word 1 trang. AI vẫn tự viết câu mở «Thực hiện Kế hoạch…» + ý trách nhiệm → «soát lại».
+  Khối ký chỉ «CHỦ TỊCH» (thiếu TM. UBND — đang sửa ở API). Hẹn 03/12 10:00.
+- 15 «Thông báo nghỉ Tết Dương lịch + phân công trực», 88,3 s — tài khoản 6, `quay-15.mjs`. Gõ 3 ô → AI 12 s, 6 credit → Word 2 trang;
+  AI để trống «Căn cứ […]»; tự thêm dặn dọn phòng, tắt điện → «soát lại». Không nói số ngày nghỉ theo luật. Hẹn 03/12 17:00.
 
 **Công cụ quay của loạt (22/11/2026):**
 - Web: `node video/cong-cu/quay-web/quay.mjs xem | dang-ky | 01 | 02` — CDP screencast khung 390×844 ×3 → `video/anh/viec-that/web-NN.mp4`
