@@ -1,0 +1,63 @@
+1
+00:00:01,100 --> 00:00:04,805
+Cuối năm — soạn kế hoạch công tác 2027
+
+2
+00:00:04,855 --> 00:00:09,672
+Từng quý — việc gì · ai làm · xong khi nào?
+
+3
+00:00:09,722 --> 00:00:12,805
+Mẫu văn bản → tìm Kế hoạch công tác
+
+4
+00:00:12,855 --> 00:00:18,638
+Mỗi việc: thời gian · đơn vị thực hiện · kết quả
+
+5
+00:00:18,688 --> 00:00:22,846
+Tên xã · người ký — đã điền sẵn
+
+6
+00:00:22,896 --> 00:00:29,057
+Gõ 3 ô: kỳ kế hoạch · mục tiêu · việc từng quý
+
+7
+00:00:29,107 --> 00:00:32,497
+Chạm Soạn bằng AI — chờ ~15 giây
+
+8
+00:00:32,547 --> 00:00:39,347
+Mỗi quý một mục — nội dung · thời gian · người chịu trách nhiệm
+
+9
+00:00:39,397 --> 00:00:43,626
+Hạn hoàn thành — AI để trống · anh chị điền
+
+10
+00:00:43,676 --> 00:00:50,091
+Phân công — AI đề xuất · soát lại theo đơn vị
+
+11
+00:00:50,141 --> 00:00:54,660
+Xem bố cục → Xuất Word
+
+12
+00:00:54,710 --> 00:01:00,422
+Tệp Word 3 trang — đủ 4 phần
+
+13
+00:01:00,472 --> 00:01:03,835
+Bổ sung chỗ trống — rồi trình ký
+
+14
+00:01:03,885 --> 00:01:09,880
+Tóm lại: Mẫu có sẵn · Gõ việc từng quý · AI chia mục · tải Word
+
+15
+00:01:09,930 --> 00:01:12,442
+Dùng thử miễn phí — ngay trên trình duyệt
+
+16
+00:01:12,492 --> 00:01:19,600
+Gói Khởi đầu 99.000đ/tháng · app.vanbanplus.giakiemso.com

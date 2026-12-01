@@ -28,6 +28,19 @@ mỗi câu soát với mã / prod, ghi ✔ đầu tệp clip. NĐ 30 chỉ đư�
 | 06 | Sổ văn bản đến tự đánh số, tự cảnh báo quá hạn | desktop | `lam-that/06` |
 | 07 | Kế hoạch, báo cáo dài → AI dựng khung từ mẫu có sẵn | web | L5 mẫu `/soan-thao?mau=` |
 | 08 | Lịch họp + album ảnh hoạt động lưu một chỗ | web | `huong-dan-web/05` |
+| 09 | Cuối năm: báo cáo tổng kết năm từ số liệu rời rạc | web | mẫu L5 «Báo cáo tổng kết» (Hành chính) |
+| 10 | Cuối năm: kế hoạch công tác năm 2027 chia theo quý | web | mẫu L5 «Kế hoạch công tác» |
+| 11 | Cuối năm: giấy mời hội nghị tổng kết | web | Soạn thảo AI › Giấy mời |
+| 12 | Cuối năm: tờ trình xin bổ sung kinh phí tổng kết, khen thưởng | web | Soạn thảo AI › Tờ trình |
+| 13 | Cuối năm: quyết định khen thưởng tập thể, cá nhân | web | Soạn thảo AI › Quyết định › mẫu khen thưởng |
+
+**Khuôn từ clip 09 (chủ dự án chốt 01/12/2026, sau nhận xét 27/11 «quá nhanh, quá ngắn»):** 75–90 s, MỘT việc, 2–3 thao tác,
+mỗi kết quả dừng ≥ 2 s + phóng chỗ bấm, đoạn AI chờ tua nhanh có nhãn; chủ đề mở đầu = việc cuối năm. Khuôn tệp gần nhất: clip 11.
+Tài khoản demo web: mỗi clip một tài khoản `VBP_TK=N` (3–6 đăng ký 01/12/2026, 30 credit/tháng; `quay.mjs dang-ky`).
+**Bẫy dựng (01/12/2026):** trang dựng nhiều thẻ video (12–20 thẻ cùng chạy bản quay 1170×2532) cho cả cảnh đen hoặc treo khi PC
+thiếu RAM — `--thu` và `soat-mp4` KHÔNG lộ. Chỗ hình đứng yên dùng ảnh tĩnh trích đúng giây (`web-NN-<giây>.png`), giữ ≤ 4 thẻ
+video; soát MP4 bằng quét độ sáng vùng điện thoại mỗi 0,25 s (`crop=iw*0.5:ih*0.5:iw*0.25:ih*0.2,fps=4,signalstats`, Y < 30 = tối).
+Dựng nhiều clip trên PC thì khóa `video/.tam/khoa-dung` (ghi `ai-giu.txt`), từng clip một.
 
 **Trạng thái:** 01 dựng PC 22/11/2026, 47,8 s — hẹn 26/11 10:00 · 02 dựng PC 22/11/2026, 50,5 s — hẹn 26/11 17:00
 · 03 dựng PC 22/11/2026, 48,1 s — hẹn 27/11 05:00 (YouTube + Facebook + TikTok; lệnh: máy chủ `~/tam-vb/dang-viec-that.sh`).
@@ -54,6 +67,23 @@ không có trong bản gốc → không phóng phần thân; «Xuất Word» c�
 - 08 «Lịch họp + album», 50,3 s — web, tài khoản 1, không AI. Cuộc họp hư cấu «Ra quân trồng cây xanh tuyến đường liên ấp» +
   3 album tạo qua giao diện; ảnh CC0 Wikimedia Commons, không mặt người (`web-08-anh/nguon.json`). Trình duyệt đặt vi-VN để ô
   ngày ra 26/11/2026. «Tải ảnh gốc» mở tab mới nên chỉ quay cảnh chạm nút. `quay-web/quay-08.mjs`.
+
+09–13 dựng PC 01/12/2026 bằng năm agent con song song, hẹn 09 01/12 17:00 · 10 02/12 05:00 · 11 02/12 10:00 · 12 02/12 17:00 ·
+13 03/12 05:00 (lệnh: máy chủ `~/tam-vb/dang-viec-that-NN.sh`; `.mjs` đã chép tay lên máy chủ, chưa track — xoá trước `git pull`):
+- 09 «Báo cáo tổng kết năm», 79,7 s — tài khoản 3, `quay-web/quay-09.mjs`. Mẫu «Báo cáo tổng kết» (Hành chính); KHÔNG dùng «Báo cáo
+  tổng kết năm 2025» (khung năm 2025, Nơi nhận «UBND huyện/quận» — lỗi mẫu cần sửa, mẫu này ra đầu khi tìm «tong ket»). Gõ 4 ô số
+  liệu hư cấu → AI 15 s, 9 credit → Word 3 trang; nguyên nhân chủ quan + kiến nghị AI đề xuất → lời «soát lại». Nghe lại «AI».
+- 10 «Kế hoạch công tác năm 2027», 79,6 s — tài khoản 4, `quay-10.mjs`. Gõ 3 ô (năm · mục tiêu · việc 4 quý) → AI 15 s, 10 credit →
+  Word 3 trang; hạn để «[...]» → lời «AI để trống». Lỗi: ô «Mục tiêu», «Nhiệm vụ» của mẫu L5 là ô một dòng. Nghe lại «hai không hai bảy».
+- 11 «Giấy mời hội nghị tổng kết năm», 78,3 s — tài khoản 1, `quay-11.mjs`. Gõ 4 ô → AI 10 s, 5 credit → Word 1 trang. Không làm
+  «bản tự kiểm điểm» (web không có loại / mẫu). Lỗi: Giấy mời không có ô người ký (Word để «[Họ và tên]»); AI thêm «Thừa ủy quyền…
+  Văn phòng UBND xã kính mời» trái khối ký TM. UBND → clip khoanh + «soát lại».
+- 12 «Tờ trình xin kinh phí tổng kết, khen thưởng», 88,9 s — tài khoản 5, `quay-12.mjs`. Gõ 4 ô (42,5 triệu) → AI 13,6 s, 7 credit →
+  Word 3 trang. AI tự thêm căn cứ luật + «nguồn dự phòng ngân sách xã» → «soát lại». Lỗi: chữ thường sau dấu chấm, «Chi ma-két»,
+  Word xuống dòng lệch ở «Căn cứ Nghị quyết số / /NQ-HĐND».
+- 13 «Quyết định khen thưởng cuối năm», 84,4 s — tài khoản 6, `quay-13.mjs`. Gõ 3 ô, người ký lấy từ Cài đặt → AI 11 s, 6 credit →
+  Word 2 trang. AI tự thêm căn cứ (không đọc tên luật), Điều 2 tiền thưởng → «AI viết thêm, soát lại». Lỗi: Nơi nhận trộn «Phó CTHĐND,
+  Phó CTUBND». Nghe lại «trang», «tệp».
 
 **Công cụ quay của loạt (22/11/2026):**
 - Web: `node video/cong-cu/quay-web/quay.mjs xem | dang-ky | 01 | 02` — CDP screencast khung 390×844 ×3 → `video/anh/viec-that/web-NN.mp4`

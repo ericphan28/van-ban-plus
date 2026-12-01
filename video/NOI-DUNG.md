@@ -21,6 +21,13 @@
 3. Quy định pháp luật: chỉ nói điều có trong nguyên văn `docs/van-ban-phap-quy/`, chép nguyên văn vào khối SOÁT đầu tệp clip.
 4. Không đọc tên «VanBanPlus» (chỉ trên hình) — tránh phải duyệt cách đọc tên riêng.
 
+5. **Clip hướng dẫn phần mềm (chủ dự án 27/11/2026, sau loạt «Việc thật» 01–08):** không hút người có nhu cầu thật vì
+   hướng dẫn quá nhanh, clip quá ngắn (48–50 s), nội dung thiếu thực tế và hấp dẫn. Loạt sau: KHÔNG theo trần 30–52 s
+   của kit; ít thao tác hơn mỗi clip, nhịp đủ chậm để làm theo (dừng trên kết quả, phóng chỗ bấm); mở bằng tình huống
+   thật cụ thể của một vai, dữ liệu trông như thật; hỏi chủ dự án độ dài / định dạng trước khi lên kế hoạch loạt mới.
+   **Đã chốt 01/12/2026:** viec-that 09+ dài 75–90 s, MỘT việc, 2–3 thao tác; chủ đề mở đầu = việc cuối năm
+   (`viec-that/KE-HOACH.md`, khuôn tệp gần nhất: clip 11).
+
 ## 3. Tên riêng và chữ viết phòng thủ
 
 | Trên hình | Lời đọc viết | Ghi chú |

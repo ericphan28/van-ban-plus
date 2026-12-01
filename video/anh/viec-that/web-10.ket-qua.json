@@ -1,0 +1,52 @@
+{
+ "tong": "80 mẫu → 4 mẫu",
+ "dsMau": [
+  "Kế hoạch công tác",
+  "Kế hoạch · Hành chính",
+  "Kế hoạch phòng chống thiên tai 2026",
+  "Kế hoạch · An ninh - Quốc phòng",
+  "Mới",
+  "Báo cáo tổng kết",
+  "Báo cáo · Hành chính",
+  "BC dân số - KHHGĐ (UBND xã)",
+  "Báo cáo · UBND xã/phường"
+ ],
+ "url": "https://app.vanbanplus.giakiemso.com/mau/chung/san-ke-hoach-cong-tac",
+ "oForm": [
+  {
+   "nhan": "Tên cơ quan/tổ chức",
+   "kieu": "input",
+   "gt": "UBND xã A"
+  },
+  {
+   "nhan": "Kỳ báo cáo/kế hoạch",
+   "kieu": "input",
+   "gt": ""
+  },
+  {
+   "nhan": "Mục tiêu",
+   "kieu": "input",
+   "gt": ""
+  },
+  {
+   "nhan": "Nhiệm vụ",
+   "kieu": "input",
+   "gt": ""
+  },
+  {
+   "nhan": "Người ký",
+   "kieu": "input",
+   "gt": "Nguyễn Văn B"
+  },
+  {
+   "nhan": "Chức danh người ký",
+   "kieu": "input",
+   "gt": "Chủ tịch"
+  }
+ ],
+ "nut": "Soạn bằng AI · 5–20 credit",
+ "nutKhoa": false,
+ "ketLuan": "Đã trừ 10 credit · còn 20",
+ "banNhap": "ỦY BAN NHÂN DÂN\nXÃ A\n-------\nSố:    /KH-UBND\n\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n--------------------\nXã A, ngày ... tháng ... năm 20...\n\n\nKẾ HOẠCH\nCông tác năm 2027\n\nCăn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;\nCăn cứ Nghị định số 30/2020/NĐ-CP ngày 05 tháng 3 năm 2020 của Chính phủ về công tác văn thư;\nUBND xã A ban hành Kế hoạch công tác năm 2027 với các nội dung cụ thể như sau:\n\nI. MỤC ĐÍCH, YÊU CẦU\n\n1. Mục đích\n- Tập trung chỉ đạo, điều hành nhằm hoàn thành thắng lợi các chỉ tiêu phát triển kinh tế - xã hội năm 2027 trên địa bàn xã.\n- Nâng cao hiệu lực, hiệu quả quản lý nhà nước; phát huy tinh thần trách nhiệm của đội ngũ công chức và các ban ngành, đoàn thể trong việc thực hiện nhiệm vụ được giao.\n\n2. Yêu cầu\n- Đảm bảo tính khả thi, sát với tình hình thực tế tại địa phương.\n- Phân công nhiệm vụ rõ ràng, cụ thể cho từng bộ phận, cá nhân phụ trách; xác định rõ thời hạn hoàn thành và trách nhiệm người đứng đầu.\n- Có sự phối hợp chặt chẽ, đồng bộ giữa UBND xã với Ủy ban Mặt trận Tổ quốc Việt Nam xã và các tổ chức chính trị - xã hội trên địa bàn.\n\nII. NỘI DUNG VÀ THỜI GIAN THỰC HIỆN\n\n1. Quý I: Thực hiện công tác cải cách hành chính\n- Nội dung: Rà soát, đơn giản hóa các quy trình, thủ tục hành chính thuộc thẩm quyền giải quyết của UBND xã; nâng cao chất lượng hoạt động của Bộ phận Tiếp nhận và Trả kết quả; tăng cường kỷ luật, kỷ cương hành chính trong đội ngũ công chức.\n- Thời gian thực hiện: Quý I năm 2027 (hoàn thành trước ngày [...]).\n- Đơn vị, cá nhân chịu trách nhiệm: Công chức Văn phòng - Thống kê chủ trì, phối hợp với các công chức chuyên môn liên quan.\n\n2. Quý II: Thực hiện công tác chuyển đổi số\n- Nội dung: Đẩy mạnh triển khai dịch vụ công trực tuyến; tăng cường xử lý hồ sơ công việc trên môi trường điện tử; triển khai các hoạt động hỗ trợ người dân, doanh nghiệp tiếp cận và sử dụng nền tảng số tại địa phương.\n- Thời gian thực hiện: Quý II năm 2027 (hoàn thành trước ngày [...]).\n- Đơn vị, cá nhân chịu trách nhiệm: Công chức Văn hóa - Xã hội chủ trì, phối hợp với Công chức Văn phòng - Thống kê và Tổ công nghệ số cộng đồng.\n\n3. Quý III: Thực hiện công tác phòng, chống thiên tai\n- Nội dung: Chủ động rà soát các khu vực xung yếu, xây dựng và triển khai phương án phòng, chống thiên tai và tìm kiếm cứu nạn; kiểm tra các công trình phòng chống thiên tai; chuẩn bị đầy đủ lực lượng, vật tư, phương tiện theo phương châm 4 tại chỗ.\n- Thời gian thực hiện: Quý III năm 2027 (hoàn thành trước ngày [...]).\n- Đơn vị, cá nhân chịu trách nhiệm: Chỉ huy trưởng Ban Chỉ huy Quân sự xã, Công chức Địa chính - Nông nghiệp - Xây dựng và Môi trường chủ trì, phối hợp với các đơn vị có liên quan.\n\n4. Quý IV: Thực hiện tổng kết năm\n- Nội dung: Tổ chức đánh giá, kiểm điểm kết quả thực hiện các chỉ tiêu phát triển kinh tế - xã hội, quốc phòng - an ninh năm 2027; thực hiện công tác thi đua, khen thưởng đối với các tập thể, cá nhân có thành tích xuất sắc; xây dựng phương hướng, nhiệm vụ trọng tâm năm 2028.\n- Thời gian thực hiện: Quý IV năm 2027 (hoàn thành trước ngày [...]).\n- Đơn vị, cá nhân chịu trách nhiệm: Công chức Văn phòng - Thống kê chủ trì, phối hợp với các công chức chuyên môn và ban ngành, đoàn thể xã.\n\nIII. TỔ CHỨC THỰC HIỆN\n\n1. Phân công nhiệm vụ\n- Văn phòng UBND xã: Tham mưu đôn đốc, theo dõi tình hình triển khai Kế hoạch; làm đầu mối tổng hợp tình hình thực hiện của các bộ phận chuyên môn; kịp thời báo cáo Lãnh đạo UBND xã giải quyết các vướng mắc phát sinh.\n- Các công chức chuyên môn: Căn cứ nhiệm vụ được phân công tại Kế hoạch này, chủ động tham mưu xây dựng chương trình chi tiết để triển khai thực hiện bảo đảm chất lượng và tiến độ.\n- Đề nghị Ủy ban Mặt trận Tổ quốc Việt Nam xã và các đoàn thể xã: Tích cực phối hợp tuyên truyền, vận động Nhân dân thực hiện; tham gia giám sát quá trình triển khai Kế hoạch.\n\n2. Chế độ báo cáo, kiểm tra\n- Đơn vị, cá nhân được giao nhiệm vụ thực hiện báo cáo tiến độ định kỳ hàng quý (trước ngày [...]) và báo cáo tổng kết năm (trước ngày [...]) gửi về Văn phòng UBND xã để tổng hợp.\n- Lãnh đạo UBND xã tổ chức kiểm tra định kỳ hoặc đột xuất tiến độ thực hiện nhiệm vụ của các bộ phận để kịp thời chỉ đạo, điều chỉnh.\n\nIV. KINH PHÍ THỰC HIỆN\n\n- Kinh phí thực hiện Kế hoạch được bố trí từ nguồn ngân sách nhà nước của xã năm 2027 theo quy định của Luật Ngân sách nhà nước và các nguồn kinh phí hợp pháp khác (nếu có).\n- Phân bổ kinh phí chi tiết cho từng hoạt động: [...].\n\nYêu cầu các ban ngành, đoàn thể nghiêm túc triển khai thực hiện./.\n\n\nNơi nhận:\n- UBND tỉnh B (báo cáo);\n- Các sở, ban, ngành tỉnh B (để phối hợp);\n- Thường trực HĐND xã (báo cáo);\n- Chủ tịch, các Phó Chủ tịch UBND xã;\n- Ủy ban MTTQVN xã và các đoàn thể xã (để phối hợp);\n- Các công chức chuyên môn xã;\n- Lưu: VT, VP.\n\nTM. ỦY BAN NHÂN DÂN\nCHỦ TỊCH\n(Chữ ký, đóng dấu)\n\n\n\n\nNguyễn Văn B",
+ "tepWord": "Ke-hoach-Cong-tac-nam-2027.docx"
+}

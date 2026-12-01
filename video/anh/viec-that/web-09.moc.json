@@ -1,0 +1,101 @@
+{
+ "_ghi_chu": "s = giây trong MP4 (chép từ log quay 01/12/2026; ghép lại tay vì ffmpeg thiếu bộ nhớ)",
+ "moc": [
+  {
+   "nhan": "mau",
+   "s": 1.51
+  },
+  {
+   "nhan": "cham-tim",
+   "s": 1.93
+  },
+  {
+   "nhan": "ds-tong-ket",
+   "s": 5.73
+  },
+  {
+   "nhan": "cham-mau",
+   "s": 7.32
+  },
+  {
+   "nhan": "chi-tiet",
+   "s": 9.02
+  },
+  {
+   "nhan": "o-can-dien",
+   "s": 12.19
+  },
+  {
+   "nhan": "khung-mau",
+   "s": 15.58
+  },
+  {
+   "nhan": "khung-luot",
+   "s": 19.82
+  },
+  {
+   "nhan": "cham-soan-theo-mau",
+   "s": 23.13
+  },
+  {
+   "nhan": "form-mau",
+   "s": 27.53
+  },
+  {
+   "nhan": "go-Ky-bao-cao",
+   "s": 29.47
+  },
+  {
+   "nhan": "go-Ket-qua",
+   "s": 31.15
+  },
+  {
+   "nhan": "go-Ton-tai",
+   "s": 39.03
+  },
+  {
+   "nhan": "go-Phuong-huong",
+   "s": 42.86
+  },
+  {
+   "nhan": "cham-soan-ai",
+   "s": 52.72
+  },
+  {
+   "nhan": "ai-dang-xu-ly",
+   "s": 52.77
+  },
+  {
+   "nhan": "ai-xong",
+   "s": 67.77
+  },
+  {
+   "nhan": "ket-qua-dau",
+   "s": 69.56
+  },
+  {
+   "nhan": "luot-xong",
+   "s": 82.37
+  },
+  {
+   "nhan": "cham-bo-cuc",
+   "s": 83.76
+  },
+  {
+   "nhan": "bo-cuc",
+   "s": 85.66
+  },
+  {
+   "nhan": "cham-xuat-word",
+   "s": 94.13
+  },
+  {
+   "nhan": "da-tai-word",
+   "s": 97.13
+  },
+  {
+   "nhan": "het",
+   "s": 100.24
+  }
+ ]
+}

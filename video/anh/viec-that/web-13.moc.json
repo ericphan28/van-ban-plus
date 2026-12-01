@@ -1,0 +1,149 @@
+{
+ "_ghi_chu": "s = giây trong MP4; hop = [x0,y0,x1,y1] % khung 390×844",
+ "moc": [
+  {
+   "nhan": "soan-thao",
+   "s": 1.81
+  },
+  {
+   "nhan": "cham-quyet-dinh",
+   "s": 4.89,
+   "hop": [
+    51.3,
+    14,
+    95.9,
+    29.3
+   ]
+  },
+  {
+   "nhan": "form-loai",
+   "s": 6.43
+  },
+  {
+   "nhan": "cham-loai-qd",
+   "s": 7.62,
+   "hop": [
+    8.5,
+    22.6,
+    91.5,
+    28.3
+   ]
+  },
+  {
+   "nhan": "da-chon-khen-thuong",
+   "s": 8.03
+  },
+  {
+   "nhan": "form",
+   "s": 9.85
+  },
+  {
+   "nhan": "go-Tập thể / cá nhân được khen",
+   "s": 11.23,
+   "hop": [
+    8.5,
+    32.5,
+    91.5,
+    38.2
+   ]
+  },
+  {
+   "nhan": "go-Thành tích",
+   "s": 15.91,
+   "hop": [
+    8.5,
+    42.3,
+    91.5,
+    52.7
+   ]
+  },
+  {
+   "nhan": "go-Hình thức khen thưởng",
+   "s": 19.09,
+   "hop": [
+    8.5,
+    56.9,
+    91.5,
+    62.6
+   ]
+  },
+  {
+   "nhan": "o-ky",
+   "s": 22.9
+  },
+  {
+   "nhan": "cham-soan-ai",
+   "s": 30.17,
+   "hop": [
+    8.5,
+    78.5,
+    67,
+    83.7
+   ]
+  },
+  {
+   "nhan": "ai-dang-xu-ly",
+   "s": 30.2
+  },
+  {
+   "nhan": "ai-xong",
+   "s": 41.61
+  },
+  {
+   "nhan": "ket-qua-dau",
+   "s": 43.38
+  },
+  {
+   "nhan": "luot-xong",
+   "s": 52.94
+  },
+  {
+   "nhan": "cham-bo-cuc",
+   "s": 54.52,
+   "hop": [
+    4.1,
+    18.8,
+    35.6,
+    24.1
+   ]
+  },
+  {
+   "nhan": "bo-cuc",
+   "s": 56.35
+  },
+  {
+   "nhan": "bo-cuc-1",
+   "s": 61.35
+  },
+  {
+   "nhan": "bo-cuc-2",
+   "s": 62.86
+  },
+  {
+   "nhan": "bo-cuc-3",
+   "s": 64.36
+  },
+  {
+   "nhan": "bo-cuc-4",
+   "s": 65.88
+  },
+  {
+   "nhan": "cham-xuat-word",
+   "s": 69.13,
+   "hop": [
+    4.1,
+    25,
+    33.8,
+    30.2
+   ]
+  },
+  {
+   "nhan": "da-tai-word",
+   "s": 69.32
+  },
+  {
+   "nhan": "het",
+   "s": 72.43
+  }
+ ]
+}

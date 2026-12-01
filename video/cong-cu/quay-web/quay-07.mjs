@@ -14,7 +14,7 @@ const { chromium } = createRequire("D:/AIVanBanCaNhan/vanbanplus-web/package.jso
 const WEB = "https://app.vanbanplus.giakiemso.com";
 const RA = "D:/AIVanBanCaNhan/video/anh/viec-that";
 const THU = "D:/AIVanBanCaNhan/video/.tam/quay-07";
-const SO_TK = process.env.VBP_TK === "2" ? "-2" : "";
+const SO_TK = process.env.VBP_TK && process.env.VBP_TK !== "1" ? `-${process.env.VBP_TK}` : "";
 const TEP_TK = `C:/Users/PC/.gikidi/vanbanplus-demo-web-clip${SO_TK}.txt`;
 const W = 390, H = 844;
 const che = process.argv[2];

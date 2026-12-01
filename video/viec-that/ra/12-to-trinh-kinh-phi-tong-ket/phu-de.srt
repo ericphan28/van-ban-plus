@@ -1,0 +1,87 @@
+1
+00:00:01,100 --> 00:00:05,424
+Dự toán thiếu tiền khen thưởng — phải làm tờ trình
+
+2
+00:00:05,474 --> 00:00:09,870
+Lý do · số tiền · từng khoản chi — viết sao cho kịp?
+
+3
+00:00:09,920 --> 00:00:13,716
+Soạn thảo AI → Tờ trình
+
+4
+00:00:13,766 --> 00:00:15,907
+Cơ quan ban hành — điền sẵn
+
+5
+00:00:15,957 --> 00:00:17,941
+Kính gửi — cấp trình
+
+6
+00:00:17,991 --> 00:00:21,443
+Vấn đề trình — kinh phí tổng kết, khen thưởng
+
+7
+00:00:21,493 --> 00:00:26,189
+Lý do — dự toán thiếu · 6 tập thể · 15 cá nhân
+
+8
+00:00:26,239 --> 00:00:29,075
+Kinh phí — tổng số · từng khoản
+
+9
+00:00:29,125 --> 00:00:33,061
+Người ký · chức danh — điền sẵn
+
+10
+00:00:33,111 --> 00:00:36,101
+Soạn bằng AI · chờ ~15 giây
+
+11
+00:00:36,151 --> 00:00:40,100
+Xong — Đã trừ 7 credit
+
+12
+00:00:40,150 --> 00:00:42,951
+Xem bố cục → trang tờ trình
+
+13
+00:00:43,001 --> 00:00:47,628
+Tên cơ quan · quốc hiệu · tên loại · trích yếu
+
+14
+00:00:47,678 --> 00:00:52,395
+Tổng kinh phí — kèm số tiền bằng chữ
+
+15
+00:00:52,445 --> 00:00:56,957
+Từng khoản chi — hội nghị · khen thưởng
+
+16
+00:00:57,007 --> 00:01:00,240
+Xuất Word → tải về máy
+
+17
+00:01:00,290 --> 00:01:03,513
+Tệp Word — sửa được ngay
+
+18
+00:01:03,563 --> 00:01:07,221
+Khối ký — tên người ký điền sẵn
+
+19
+00:01:07,271 --> 00:01:12,694
+Căn cứ · nguồn kinh phí AI tự thêm — soát lại
+
+20
+00:01:12,744 --> 00:01:19,187
+Tóm lại: Chọn Tờ trình · gõ 4 ô · AI viết lý do · từng khoản · Soát căn cứ · trình ký
+
+21
+00:01:19,237 --> 00:01:21,749
+Dùng thử miễn phí — ngay trên trình duyệt
+
+22
+00:01:21,799 --> 00:01:28,907
+Gói Khởi đầu 99.000đ/tháng · app.vanbanplus.giakiemso.com

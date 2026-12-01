@@ -1,0 +1,167 @@
+{
+ "_ghi_chu": "s = giây trong MP4; hop = [x0,y0,x1,y1] % khung 390×844",
+ "moc": [
+  {
+   "nhan": "mau",
+   "s": 1.51
+  },
+  {
+   "nhan": "cham-tim",
+   "s": 1.92,
+   "hop": [
+    14.1,
+    14.6,
+    92.6,
+    19.5
+   ]
+  },
+  {
+   "nhan": "ds-ke-hoach",
+   "s": 7.25
+  },
+  {
+   "nhan": "cham-mau",
+   "s": 9.43,
+   "hop": [
+    4.1,
+    34.6,
+    95.9,
+    41.9
+   ]
+  },
+  {
+   "nhan": "chi-tiet",
+   "s": 11.08
+  },
+  {
+   "nhan": "o-can-dien",
+   "s": 14.45
+  },
+  {
+   "nhan": "khung-mau",
+   "s": 18.25
+  },
+  {
+   "nhan": "khung-cong-viec",
+   "s": 21.57
+  },
+  {
+   "nhan": "cham-soan-theo-mau",
+   "s": 26.67,
+   "hop": [
+    4.1,
+    23.7,
+    64.3,
+    28.9
+   ]
+  },
+  {
+   "nhan": "form-mau",
+   "s": 28.57
+  },
+  {
+   "nhan": "go-Kbocokhoch",
+   "s": 31.74,
+   "hop": [
+    8.5,
+    32.1,
+    91.5,
+    37.8
+   ]
+  },
+  {
+   "nhan": "go-Mctiu",
+   "s": 34.75,
+   "hop": [
+    8.5,
+    41.9,
+    91.5,
+    47.6
+   ]
+  },
+  {
+   "nhan": "go-Nhimv",
+   "s": 39.27,
+   "hop": [
+    8.5,
+    51.8,
+    91.5,
+    57.5
+   ]
+  },
+  {
+   "nhan": "da-go",
+   "s": 44.49
+  },
+  {
+   "nhan": "cham-soan-ai",
+   "s": 51.29,
+   "hop": [
+    8.5,
+    78.6,
+    67,
+    83.8
+   ]
+  },
+  {
+   "nhan": "ai-dang-xu-ly",
+   "s": 51.33
+  },
+  {
+   "nhan": "ai-xong",
+   "s": 66.37
+  },
+  {
+   "nhan": "ket-qua-dau",
+   "s": 68.16
+  },
+  {
+   "nhan": "luot-2",
+   "s": 75.18
+  },
+  {
+   "nhan": "luot-5",
+   "s": 79.15
+  },
+  {
+   "nhan": "luot-8",
+   "s": 83.08
+  },
+  {
+   "nhan": "luot-xong",
+   "s": 83.08
+  },
+  {
+   "nhan": "cham-bo-cuc",
+   "s": 84.26,
+   "hop": [
+    4.1,
+    18.8,
+    35.6,
+    24.1
+   ]
+  },
+  {
+   "nhan": "bo-cuc",
+   "s": 86.16
+  },
+  {
+   "nhan": "cham-xuat-word",
+   "s": 94.33,
+   "hop": [
+    4.1,
+    25,
+    33.8,
+    30.2
+   ]
+  },
+  {
+   "nhan": "da-tai-word",
+   "s": 96.38
+  },
+  {
+   "nhan": "het",
+   "s": 99.51
+  }
+ ]
+}

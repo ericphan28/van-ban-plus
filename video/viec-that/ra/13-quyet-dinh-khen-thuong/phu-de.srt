@@ -1,0 +1,83 @@
+1
+00:00:01,100 --> 00:00:05,623
+Danh sách khen đã chốt — cần quyết định trình ký
+
+2
+00:00:05,673 --> 00:00:10,244
+1 tập thể · 2 cá nhân — kịp trao ở hội nghị tổng kết?
+
+3
+00:00:10,294 --> 00:00:13,383
+Soạn thảo AI → Quyết định
+
+4
+00:00:13,433 --> 00:00:16,678
+Loại quyết định → Quyết định khen thưởng
+
+5
+00:00:16,728 --> 00:00:19,557
+Ô 1 — tập thể · từng cá nhân
+
+6
+00:00:19,607 --> 00:00:22,052
+Thành tích — hoàn thành xuất sắc nhiệm vụ
+
+7
+00:00:22,102 --> 00:00:24,517
+Hình thức — Giấy khen của Chủ tịch xã
+
+8
+00:00:24,567 --> 00:00:29,278
+Người ký · chức danh — lấy sẵn từ Cài đặt
+
+9
+00:00:29,328 --> 00:00:32,012
+Soạn bằng AI · chờ ~10 giây
+
+10
+00:00:32,062 --> 00:00:36,011
+Xong — Đã trừ 6 credit
+
+11
+00:00:36,061 --> 00:00:38,661
+Xem bố cục → trang quyết định
+
+12
+00:00:38,711 --> 00:00:43,184
+Tên cơ quan · quốc hiệu · tiêu đề quyết định
+
+13
+00:00:43,234 --> 00:00:47,524
+Điều 1 — tập thể · từng cá nhân tách riêng
+
+14
+00:00:47,574 --> 00:00:52,675
+Cuối trang — Chủ tịch · Nguyễn Văn B đã điền
+
+15
+00:00:52,725 --> 00:00:55,958
+Xuất Word → tải về máy
+
+16
+00:00:56,008 --> 00:00:59,451
+Tệp Word 2 trang — sửa được ngay
+
+17
+00:00:59,501 --> 00:01:04,445
+Căn cứ · tiền thưởng — AI viết thêm, soát lại
+
+18
+00:01:04,495 --> 00:01:08,376
+Ghi số · ngày tháng → trình ký
+
+19
+00:01:08,426 --> 00:01:14,628
+Tóm lại: Chọn mẫu · gõ 3 ô · AI viết đủ khung · Soát căn cứ · trình ký
+
+20
+00:01:14,678 --> 00:01:17,190
+Dùng thử miễn phí — ngay trên trình duyệt
+
+21
+00:01:17,240 --> 00:01:24,348
+Gói Khởi đầu 99.000đ/tháng · app.vanbanplus.giakiemso.com
